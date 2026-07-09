@@ -1,0 +1,13 @@
+Review Transcript: MacBook Pro 16-inch (M3 Max)
+
+Hey everyone, welcome back to the channel. Today we are looking at the brand new MacBook Pro 16-inch powered by the M3 Max chip. This is Apple's latest flagship laptop and honestly, it is an absolute beast.
+
+Starting with the display - we have a 16-inch Liquid Retina XDR screen that is stunning. Colors are vibrant, blacks are deep, and the brightness is more than enough for outdoor use. If you do video editing or color grading, this display is going to make you very happy.
+
+Performance-wise, the M3 Max is no joke. I tested it with Final Cut Pro, DaVinci Resolve, and even compiled massive React projects, and it just breezed through everything. Apple claims up to 22 hours of battery life, and while I didn't get exactly that in real-world use, I was easily getting 14 to 16 hours with heavy browsing, coding, and media consumption. That is still incredible.
+
+The build quality is premium as expected - aluminum unibody, solid keyboard, great trackpad. MagSafe charging is back and it is so convenient. You also get multiple Thunderbolt ports and an HDMI port, which is a nice improvement.
+
+Now for the downsides - it is very expensive. You are paying a premium for the Apple ecosystem. It is also quite heavy at nearly 2.2 kilograms. And once you buy it, you cannot upgrade RAM or storage later, so you need to configure it right at purchase.
+
+Overall, if you are a creative professional, developer, or someone who values battery life and build quality, this is one of the best laptops money can buy. I would give it a 9.5 out of 10.

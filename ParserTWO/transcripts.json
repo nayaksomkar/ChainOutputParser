@@ -1,0 +1,107 @@
+[
+    {
+        "review_id": 1,
+        "review_content": {
+            "product_name": "MacBook Pro 16-inch (M3 Max)",
+            "brand": "Apple",
+            "category": "Laptop",
+            "overall_sentiment": "Positive",
+            "key_features": [
+                "16‑inch Liquid Retina XDR display with vibrant colors and deep blacks",
+                "High brightness suitable for outdoor use",
+                "M3 Max chip delivering strong performance in Final Cut Pro, DaVinci Resolve, and large code projects",
+                "Battery life up to 22 hours claimed; 14‑16 hours in heavy real‑world use",
+                "Aluminum unibody build with solid keyboard and great trackpad",
+                "MagSafe charging",
+                "Multiple Thunderbolt ports and an HDMI port"
+            ],
+            "pros": [
+                "Stunning display quality",
+                "Exceptional performance",
+                "Excellent battery life",
+                "Premium build quality",
+                "Convenient MagSafe charging",
+                "Versatile port selection"
+            ],
+            "cons": [
+                "Very expensive",
+                "Heavily weighted at nearly 2.2 kg",
+                "No upgradeability for RAM or storage after purchase"
+            ],
+            "rating": "9.5 out of 10",
+            "summary": "The new 16‑inch MacBook Pro powered by the M3 Max delivers a breathtaking Liquid Retina XDR display, blazing performance, long battery life, and premium build quality, complemented by convenient MagSafe charging and ample ports. Its high price, weight, and lack of upgrade options are drawbacks, but overall it earns a 9.5/10 from the reviewer."
+        }
+    },
+    {
+        "review_id": 2,
+        "review_content": {
+            "product_name": "Dell XPS 16",
+            "brand": "Dell",
+            "category": "Windows laptop",
+            "overall_sentiment": "Positive",
+            "key_features": [
+                "16‑inch OLED 4K display",
+                "Bezel‑less design",
+                "Intel Core Ultra processors",
+                "NVIDIA RTX 4070 graphics",
+                "Recycled aluminum and carbon fiber build",
+                "Keyboard with great travel",
+                "Haptic touchpad",
+                "Battery life of 8–10 hours",
+                "Improved ports (limited USB‑A options)"
+            ],
+            "pros": [
+                "Stunning OLED 4K screen with vibrant colors",
+                "Modern bezel‑less look",
+                "Smooth performance for day‑to‑day tasks and light gaming/video editing",
+                "Durable, lightweight construction",
+                "Excellent keyboard travel",
+                "Top‑tier haptic touchpad",
+                "Decent battery life for a Windows laptop",
+                "Improved port selection"
+            ],
+            "cons": [
+                "High price, especially for OLED and RTX configurations",
+                "Battery life does not match MacBook Pro",
+                "Limited USB‑A port availability"
+            ],
+            "rating": "8 out of 10",
+            "summary": "The Dell XPS 16 delivers a gorgeous 16‑inch OLED 4K display, strong Core Ultra and RTX 4070 performance, and a premium recycled‑material build, but its high price, limited USB‑A ports, and battery life that falls short of the MacBook Pro temper its appeal."
+        }
+    },
+    {
+        "review_id": 3,
+        "review_content": {
+            "product_name": "Lenovo ThinkPad X1 Carbon Gen 11",
+            "brand": "Lenovo",
+            "category": "Laptop",
+            "overall_sentiment": "Positive",
+            "key_features": [
+                "1.1 kg lightweight carbon fiber build",
+                "Legendary spacious, clicky keyboard",
+                "14‑inch display with optional 2.8K OLED",
+                "1080p webcam with AI noise cancellation",
+                "Intel latest processors",
+                "10‑12 hour battery life",
+                "Ports: 2× Thunderbolt 4, 2× USB‑A, HDMI, headphone jack",
+                "No dongle needed for most scenarios"
+            ],
+            "pros": [
+                "Very lightweight yet robust chassis",
+                "Excellent keyboard ideal for long typing sessions",
+                "Sharp, bright display options",
+                "Good webcam and noise cancellation for remote work",
+                "Solid performance for multitasking, coding, and light creative work",
+                "Long battery life for a Windows business laptop",
+                "Practical port selection without the need for a dongle"
+            ],
+            "cons": [
+                "Base model display is only 1080p, feels low for the price",
+                "OLED or 4K screen options reduce battery life noticeably",
+                "Not designed for gaming or heavy creative workloads"
+            ],
+            "rating": "8.5/10",
+            "summary": "The Lenovo ThinkPad X1 Carbon Gen 11 remains a top choice for business users, offering a lightweight carbon fiber chassis, exceptional keyboard, bright 14‑inch display, and solid performance with long battery life, though its base 1080p screen and lack of gaming/creative power are limitations."
+        }
+    }
+]
